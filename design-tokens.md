@@ -41,3 +41,6 @@ Another groomer's name would be wrong here: the bows, their four colours, the st
 
 ## Compared with earlier sites
 Ravenous: espresso, coral and sage on cream; Nunito and Figtree; pills and rounded cards; text left, photo right. This differs on all four.
+
+## Inner pages
+Each opens with one long canvas ribbon, slant-cut at the end, pointing at a dog. The binding matches that dog's bow. The dogs page is sorted by what each dog wore. Halloween adds orange #E8622C, from the bandanas, as binding only.
